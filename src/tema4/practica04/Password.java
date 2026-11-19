@@ -5,36 +5,36 @@ import java.util.Random;
 /** Práctica 04: contraseña encapsulada (no se puede modificar desde fuera). */
 public class Password {
 
-    private static final int LONGITUD_POR_DEFECTO = 8;
-    private static final String CARACTERES =
+    private int longitudPorDefecto = 8;
+    private String caracteres =
             "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
 
     private int longitud;
     private String contrasena;
 
     public Password() {
-        this(LONGITUD_POR_DEFECTO);
+        setLongitud(longitudPorDefecto);
     }
 
-    public Password(int longitud) {
-        setLongitud(longitud);
+    public Password(int longitudInicial) {
+        setLongitud(longitudInicial);
     }
 
     public int getLongitud() { return longitud; }
     public String getContrasena() { return contrasena; }
 
     // No hay setContrasena(): la contraseña solo se genera dentro de la clase
-    public void setLongitud(int longitud) {
-        this.longitud = longitud > 0 ? longitud : LONGITUD_POR_DEFECTO;
-        this.contrasena = generarPassword();
+    public void setLongitud(int nuevaLongitud) {
+        longitud = nuevaLongitud > 0 ? nuevaLongitud : longitudPorDefecto;
+        contrasena = generarPassword();
     }
 
-    /** Metodo auxiliar privado: solo lo usa la propia clase. */
+    /** Método auxiliar privado: solo lo usa la propia clase. */
     private String generarPassword() {
         Random r = new Random();
         String resultado = "";
         for (int i = 0; i < longitud; i++) {
-            resultado += CARACTERES.charAt(r.nextInt(CARACTERES.length()));
+            resultado += caracteres.charAt(r.nextInt(caracteres.length()));
         }
         return resultado;
     }
