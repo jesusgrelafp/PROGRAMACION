@@ -1,4 +1,4 @@
-package tema4.practica05;
+package tema4.practica11;
 
 /** Práctica 05: un libro que se puede abrir, cerrar y leer. */
 public class Libro {
