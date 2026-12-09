@@ -1,7 +1,7 @@
-package tema4.practica14;
+package tema4.practica10;
 
 /**
- * Práctica 14: un rectángulo formado por dos objetos Punto.
+ * Práctica 10: un rectángulo formado por dos objetos Punto.
  * Guarda COPIAS de los puntos recibidos para que nadie de fuera pueda
  * deformar el rectángulo modificando esos puntos.
  */

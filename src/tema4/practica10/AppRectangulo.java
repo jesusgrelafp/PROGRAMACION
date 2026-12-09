@@ -1,6 +1,8 @@
-package tema4.practica14;
+package tema4.practica10;
 
-/** Práctica 14: prueba de la clase Rectangulo. */
+import java.util.ArrayList;
+
+/** Práctica 10: prueba de la clase Rectangulo. */
 public class AppRectangulo {
 
     public static void main(String[] args) {
@@ -20,5 +22,29 @@ public class AppRectangulo {
 
         origen.setX(100);   // r1 guardó una copia: no le afecta
         System.out.println("Tras cambiar el punto original: " + r1);
+
+        // --- ArrayList<Rectangulo>: comprobamos qué parejas se solapan ---
+        ArrayList<Rectangulo> rectangulos = new ArrayList<>();
+        rectangulos.add(new Rectangulo(new Punto(0, 0), 4, 3));
+        rectangulos.add(new Rectangulo(new Punto(3, 2), 5, 5));
+        rectangulos.add(new Rectangulo(new Punto(10, 10), 2, 2));
+        rectangulos.add(new Rectangulo(new Punto(1, 1), 2, 2));
+        rectangulos.add(new Rectangulo(new Punto(20, 0), 3, 3));
+
+        System.out.println("\nRectángulos de la lista:");
+        for (Rectangulo r : rectangulos) {
+            System.out.println(r);
+        }
+
+        System.out.println("\nParejas que se solapan:");
+        for (int i = 0; i < rectangulos.size(); i++) {
+            for (int j = i + 1; j < rectangulos.size(); j++) {
+                Rectangulo a = rectangulos.get(i);
+                Rectangulo b = rectangulos.get(j);
+                if (Rectangulo.seSolapan(a, b)) {
+                    System.out.println(a + " SE SOLAPA CON " + b);
+                }
+            }
+        }
     }
 }

@@ -1,6 +1,6 @@
 package tema4.practica11;
 
-/** Práctica 05: dos personas que se hablan (un objeto envía mensajes a otro). */
+/** Práctica 11: dos personas que se hablan (un objeto envía mensajes a otro). */
 public class Persona {
 
     private String nombre;

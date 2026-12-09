@@ -1,8 +1,9 @@
 package tema4.practica11;
 
+import java.util.ArrayList;
 import java.util.Random;
 
-/** Práctica 05: prueba de Libro y Persona. */
+/** Práctica 11: prueba de Libro y Persona. */
 public class App {
 
     public static void main(String[] args) {
@@ -34,5 +35,30 @@ public class App {
         Persona ana = new Persona("Ana", 19);
         Persona luis = new Persona("Luis", 22);
         ana.hablar(luis);
+
+        // --- ArrayList<Libro>: los guardamos todos y buscamos uno por título ---
+        ArrayList<Libro> libros = new ArrayList<>();
+        libros.add(libro1);
+        libros.add(libro2);
+        libros.add(new Libro("Cien años de soledad", "Gabriel García Márquez", 15));
+
+        System.out.println("\nTodos los libros de la biblioteca:");
+        for (Libro l : libros) {
+            l.mostrarDatos();
+        }
+
+        String tituloBuscado = "La Regenta";
+        Libro encontrado = null;
+        for (Libro l : libros) {
+            if (l.getTitulo().equalsIgnoreCase(tituloBuscado)) {
+                encontrado = l;
+            }
+        }
+        if (encontrado != null) {
+            System.out.println("\nEncontrado '" + tituloBuscado + "':");
+            encontrado.mostrarDatos();
+        } else {
+            System.out.println("\nNo se ha encontrado el libro '" + tituloBuscado + "'");
+        }
     }
 }

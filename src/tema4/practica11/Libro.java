@@ -1,6 +1,6 @@
 package tema4.practica11;
 
-/** Práctica 05: un libro que se puede abrir, cerrar y leer. */
+/** Práctica 11: un libro que se puede abrir, cerrar y leer. */
 public class Libro {
 
     private String titulo;
@@ -15,6 +15,7 @@ public class Libro {
         this.numPaginas = Math.max(numPaginas, 1);
     }
 
+    public String getTitulo() { return titulo; }
     public int getNumPaginas() { return numPaginas; }
     public int getPaginaActual() { return paginaActual; }
 

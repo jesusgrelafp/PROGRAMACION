@@ -1,4 +1,4 @@
-package tema4.practica14;
+package tema4.practica10;
 
 /** La clase Punto completa de la diapositiva «La clase Punto completa». */
 public class Punto {
