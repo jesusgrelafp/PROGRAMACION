@@ -1,0 +1,7 @@
+# Compilados de Java
+*.class
+/out/
+
+# Metadatos de IntelliJ IDEA
+.idea/
+*.iml
