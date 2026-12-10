@@ -1,4 +1,4 @@
-package tema4.practica07;
+package tema4.practica05;
 
 /** Práctica 07: hora del día con validación en los setters. */
 public class Hora {

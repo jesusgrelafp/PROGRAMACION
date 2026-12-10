@@ -1,4 +1,4 @@
-package tema4.practica12;
+package tema4.practica09;
 
 /** Práctica 12: la clase Producto de las cuestiones (tal cual el enunciado). */
 public class Producto {

@@ -1,5 +1,6 @@
-package tema4.practica07;
-import tema4.practica07.Hora;
+package tema4.practica05;
+import tema4.practica05.Hora;
+
 /** Práctica 07: prueba de la clase Hora. */
 public class AppHora {
 

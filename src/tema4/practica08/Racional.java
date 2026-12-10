@@ -1,4 +1,4 @@
-package tema4.practica11;
+package tema4.practica08;
 
 /** Práctica 11: números racionales con métodos estáticos. */
 public class Racional {

@@ -9,8 +9,14 @@ public class Circulo {
         this.radio = radio;
     }
 
-    public double getRadio() { return radio; }
-    public void setRadio(double radio) { this.radio = radio; }
+    public double getRadio() {
+        return radio;
+    }
+
+    public void setRadio(double radio) {
+        this.radio = radio;
+    }
+
 
     public double calcularCircunferencia() {
         return 2 * Math.PI * radio;
@@ -23,4 +29,5 @@ public class Circulo {
     public double calcularDiametro() {
         return 2 * radio;
     }
+
 }

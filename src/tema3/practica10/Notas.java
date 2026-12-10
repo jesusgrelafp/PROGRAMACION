@@ -25,10 +25,12 @@ public class Notas {
     }
 
     public static void main(String[] args) {
-        double[] impar = {7.5, 3, 9, 5, 6};
-        double[] par = {4, 8.5, 2, 10, 6, 7};
+        double[] impar = {7.5, 8, 3, 5, 4, 6, 2.5, 7, 9};
+        double[] par = {7.5, 8, 3, 5, 4, 6, 2.5, 7, 9, 0};
+        System.out.println("----------- IMPAR -------------------");
         resumen(impar);
         System.out.println("Original sin cambios: " + Arrays.toString(impar));
+        System.out.println("----------- PAR -------------------");
         resumen(par);
     }
 }

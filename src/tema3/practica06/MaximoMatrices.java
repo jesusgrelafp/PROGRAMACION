@@ -14,10 +14,8 @@ public class MaximoMatrices {
     }
 
     static void mostrarMatrizMaxima(int[][] a, int[][] b) {
-
         int[][] c = matrizMaxima(a, b);
         if(c != null) {
-
             for (int[] fila : c) {
                 System.out.println(Arrays.toString(fila));
             }

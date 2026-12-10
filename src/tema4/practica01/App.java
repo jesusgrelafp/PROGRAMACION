@@ -33,5 +33,9 @@ public class App {
 
         coche1.mostrarVelocidad();   // 60 km/h
         coche2.mostrarVelocidad();   // 0 km/h: cada coche tiene su propia velocidad
+
+        System.out.println(coche1);
+        System.out.println(coche2);
+
     }
 }

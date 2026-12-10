@@ -27,7 +27,8 @@ public class TemperaturasMeses {
 
     private static boolean estaEnLosPrimeros(int valor, int n) {
         for (int i = 0; i < n; i++) {
-            if (temperaturaMeses[i] == valor) return true;
+            if (temperaturaMeses[i] == valor)
+                return true;
         }
         return false;
     }
@@ -51,7 +52,8 @@ public class TemperaturasMeses {
     static void mesesCalurosos() {
         System.out.print("Meses con más de 30 grados:");
         for (int i = 0; i < temperaturaMeses.length; i++) {
-            if (temperaturaMeses[i] > 30) System.out.print(" " + (i + 1));
+            if (temperaturaMeses[i] > 30)
+                System.out.print(" " + (i + 1));
         }
         System.out.println();
     }
@@ -59,7 +61,8 @@ public class TemperaturasMeses {
     /** Con return: deja de recorrer en cuanto encuentra uno. */
     static boolean hayMesCaluroso() {
         for (int t : temperaturaMeses) {
-            if (t > 30) return true;
+            if (t > 30)
+                return true;
         }
         return false;
     }
@@ -78,7 +81,8 @@ public class TemperaturasMeses {
     static boolean hayRepetidas() {
         for (int i = 0; i < temperaturaMeses.length; i++) {
             for (int j = i + 1; j < temperaturaMeses.length; j++) {
-                if (temperaturaMeses[i] == temperaturaMeses[j]) return true;
+                if (temperaturaMeses[i] == temperaturaMeses[j])
+                    return true;
             }
         }
         return false;
@@ -98,3 +102,26 @@ public class TemperaturasMeses {
         System.out.println("¿Temperaturas repetidas? " + hayRepetidas());   // false
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

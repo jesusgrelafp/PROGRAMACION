@@ -1,4 +1,4 @@
-package tema4.practica09;
+package tema4.practica07;
 
 /** Práctica 09: una cafetera con cada constructor. */
 public class AppCafetera {

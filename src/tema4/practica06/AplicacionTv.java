@@ -1,4 +1,4 @@
-package tema4.practica08;
+package tema4.practica06;
 
 /** Práctica 08: cada televisor tiene su propio estado. */
 public class AplicacionTv {

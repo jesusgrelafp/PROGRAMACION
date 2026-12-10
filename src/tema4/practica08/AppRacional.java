@@ -1,4 +1,4 @@
-package tema4.practica11;
+package tema4.practica08;
 
 import java.util.Scanner;
 

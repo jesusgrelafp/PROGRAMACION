@@ -25,11 +25,23 @@ public class Coche {
 
     public void frenar(int decremento) {
         if (decremento > 0) {
-            velocidad = Math.max(velocidad - decremento, 0);   // nunca baja de 0
+            if ( velocidad - decremento >= 0 ) {
+                velocidad = velocidad - decremento;
+            } else {
+                velocidad = 0;
+            }
         }
     }
 
     public void mostrarVelocidad() {
         System.out.println("Coche " + matricula + ": " + velocidad + " km/h");
+    }
+
+    @Override
+    public String toString() {
+        return "Coche{" +
+                "matricula='" + matricula + '\'' +
+                ", velocidad=" + velocidad +
+                '}';
     }
 }

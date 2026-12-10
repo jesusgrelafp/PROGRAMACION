@@ -1,4 +1,4 @@
-package tema4.practica08;
+package tema4.practica06;
 
 /**
  * Práctica 08: versión final del Televisor (apartados 1 a 6).

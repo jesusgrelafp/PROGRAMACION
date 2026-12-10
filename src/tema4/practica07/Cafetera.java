@@ -1,4 +1,4 @@
-package tema4.practica09;
+package tema4.practica07;
 
 /** Práctica 09: constructores encadenados con this(...). */
 public class Cafetera {

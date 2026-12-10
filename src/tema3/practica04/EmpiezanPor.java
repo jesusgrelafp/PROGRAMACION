@@ -5,7 +5,7 @@ public class EmpiezanPor {
 
     static void mostrarEmpiezanPor(String[] palabras, char letra) {
         for (String p : palabras) {
-            if (!p.isEmpty() && p.charAt(0) == letra) {
+            if (!p.isEmpty() && p.charAt(0) == letra) { // otra manera --> p.startsWith(String.valueOf(letra))
                 System.out.println(p);
             }
         }
