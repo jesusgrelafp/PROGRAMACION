@@ -1,12 +1,10 @@
 package tema4.practica06;
 
 /**
- * Práctica 08: versión final del Televisor (apartados 1 a 6).
+ * Práctica 08: versión final del Televisor
  * - Canal: de 0 a 10, cíclico (del 10 se pasa al 0 y del 0 al 10).
  * - Volumen: de 0 a 15, se queda en los extremos.
  * - Color: de 1 a 7, se queda en los extremos.
- * El apartado 2 (no hacer nada con valores negativos o a partir de 100)
- * se sustituye por los rangos de los apartados 4 a 6.
  */
 public class Televisor {
 
