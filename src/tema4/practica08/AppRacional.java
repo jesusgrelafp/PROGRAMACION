@@ -2,11 +2,24 @@ package tema4.practica08;
 
 import java.util.Scanner;
 
-/** Práctica 11: menú de operaciones con racionales. */
+/**
+ * Práctica 8: menú de operaciones con racionales.
+ * <p>
+ * Crea dos racionales, A y B, y muestra un menú por consola (suma, resta,
+ * multiplicación, división, comprobación de igualdad y número de
+ * racionales creados) hasta que el usuario elige salir.
+ */
 public class AppRacional {
 
+    /** Scanner compartido para leer todos los datos por teclado. */
     private static Scanner sc = new Scanner(System.in);
 
+    /**
+     * Muestra el menú en bucle y ejecuta la opción elegida sobre los
+     * racionales A y B, hasta que se selecciona la opción 8 (Salir).
+     *
+     * @param args no se usa
+     */
     public static void main(String[] args) {
         Racional a = new Racional(0, 1);
         Racional b = new Racional(0, 1);
@@ -44,6 +57,16 @@ public class AppRacional {
         } while (opcion != 8);
     }
 
+    /**
+     * Pide por teclado un numerador y un denominador, y crea el racional
+     * correspondiente.
+     * <p>
+     * Repite la pregunta del denominador mientras sea 0, para no depender
+     * del aviso del constructor y asegurar que siempre se lee un valor
+     * válido.
+     *
+     * @return el racional leído por teclado
+     */
     private static Racional leerRacional() {
         System.out.print("Numerador: ");
         int n = sc.nextInt();
