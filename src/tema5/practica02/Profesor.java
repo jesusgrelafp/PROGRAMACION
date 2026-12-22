@@ -1,0 +1,5 @@
+package tema5.practica02;
+
+public class Profesor extends Persona {
+    public Profesor(String nombre) { super(nombre); }
+}
