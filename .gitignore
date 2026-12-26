@@ -5,3 +5,6 @@
 # Metadatos de IntelliJ IDEA
 .idea/
 *.iml
+
+# Compilados de Maven
+target/
