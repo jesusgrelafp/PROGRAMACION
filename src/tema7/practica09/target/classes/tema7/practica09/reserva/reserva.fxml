@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefWidth="360.0" spacing="14.0" xmlns:fx="http://javafx.com/fxml" fx:controller="tema7.practica09.reserva.ReservaControlador">
+   <padding>
+      <Insets bottom="18.0" left="18.0" right="18.0" top="18.0" />
+   </padding>
+   <children>
+      <GridPane hgap="10.0" vgap="10.0">
+         <columnConstraints>
+            <ColumnConstraints minWidth="80.0" />
+            <ColumnConstraints hgrow="ALWAYS" />
+         </columnConstraints>
+         <children>
+            <Label text="Profesor/a:" />
+            <TextField fx:id="campoProfesor" GridPane.columnIndex="1" />
+            <Label text="Aula:" GridPane.rowIndex="1" />
+            <ComboBox fx:id="comboAula" maxWidth="1.7976931348623157E308" promptText="Elige un aula" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label text="Fecha:" GridPane.rowIndex="2" />
+            <DatePicker fx:id="fecha" maxWidth="1.7976931348623157E308" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <CheckBox fx:id="checkProyector" text="Necesito proyector" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+         </children>
+      </GridPane>
+      <HBox alignment="CENTER_RIGHT" spacing="10.0">
+         <children>
+            <Button onAction="#limpiar" text="Limpiar" />
+            <Button fx:id="botonReservar" onAction="#reservar" text="Reservar" />
+         </children>
+      </HBox>
+      <Label fx:id="estado" text="Rellena los datos" />
+   </children>
+</VBox>

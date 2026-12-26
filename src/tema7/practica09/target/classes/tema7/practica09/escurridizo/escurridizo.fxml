@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="tema7.practica09.escurridizo.EscurridizoControlador">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="12">
+            <padding><Insets topRightBottomLeft="10"/></padding>
+            <Button fx:id="botonEmpezar" text="Empezar" onAction="#empezar"/>
+            <Label fx:id="info" text="Pulsa Empezar"/>
+        </HBox>
+    </top>
+    <center>
+        <!-- Pane no coloca a sus hijos: podemos mover el botón libremente -->
+        <Pane fx:id="zona" prefWidth="480" prefHeight="340" style="-fx-background-color: white;">
+            <Button fx:id="boton" text="¡Púlsame!" visible="false" onAction="#acertar"/>
+        </Pane>
+    </center>
+</BorderPane>

@@ -1,0 +1,25 @@
+.root {
+    -fx-font-size: 13px;
+    -fx-background-color: #eceff1;
+}
+.barra {
+    -fx-background-color: #455a64;
+    -fx-padding: 12px;
+}
+.button {
+    -fx-background-color: #607d8b;
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+    -fx-padding: 6px 14px;
+}
+.button:hover { -fx-background-color: #78909c; }
+.peligro { -fx-background-color: #c62828; }
+.ficha { -fx-padding: 20px; }
+.titulo {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+.error {
+    -fx-text-fill: #c62828;
+    -fx-font-weight: bold;
+}

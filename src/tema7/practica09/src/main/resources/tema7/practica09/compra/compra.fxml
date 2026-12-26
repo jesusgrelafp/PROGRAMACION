@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefWidth="340" prefHeight="360"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="tema7.practica09.compra.ListaCompraControlador">
+    <padding><Insets topRightBottomLeft="12"/></padding>
+    <top>
+        <HBox spacing="8">
+            <!-- onAction en el campo: responde a la tecla Intro -->
+            <TextField fx:id="campo" promptText="Producto" onAction="#anadir" HBox.hgrow="ALWAYS"/>
+            <Button text="Añadir" onAction="#anadir"/>
+        </HBox>
+    </top>
+    <center>
+        <ListView fx:id="lista">
+            <BorderPane.margin><Insets top="10" bottom="10"/></BorderPane.margin>
+        </ListView>
+    </center>
+    <bottom>
+        <Button fx:id="botonBorrar" text="Borrar seleccionado" onAction="#borrar"/>
+    </bottom>
+</BorderPane>

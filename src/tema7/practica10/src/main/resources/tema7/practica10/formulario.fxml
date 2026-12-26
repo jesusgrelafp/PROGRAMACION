@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="420" stylesheets="@estilos.css" styleClass="ficha"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="tema7.practica10.FormularioControlador">
+    <GridPane hgap="10" vgap="10">
+        <columnConstraints>
+            <ColumnConstraints minWidth="90"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+        <Label text="Nombre *"/>
+        <TextField fx:id="nombre" GridPane.columnIndex="1"/>
+        <Label text="Correo *" GridPane.rowIndex="1"/>
+        <TextField fx:id="correo" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <Label text="Teléfono *" GridPane.rowIndex="2"/>
+        <TextField fx:id="telefono" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        <Label text="Sitio web" GridPane.rowIndex="3"/>
+        <TextField fx:id="web" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+        <Button text="Imagen..." onAction="#elegirImagen" GridPane.rowIndex="4"/>
+        <Label fx:id="nombreImagen" text="Imagen por defecto" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+    </GridPane>
+    <Label fx:id="error" styleClass="error" wrapText="true"/>
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#cerrar" cancelButton="true"/>
+        <Button text="Guardar" onAction="#guardar" defaultButton="true"/>
+    </HBox>
+</VBox>

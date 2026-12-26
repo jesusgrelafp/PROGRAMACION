@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="14" stylesheets="@tresenraya.css" styleClass="fondo"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="tema7.practica09.tresenraya.TresEnRayaControlador">
+    <Label fx:id="estado" styleClass="estado"/>
+    <GridPane fx:id="rejilla" alignment="CENTER" hgap="6" vgap="6"/>
+    <Button text="Nueva partida" onAction="#reiniciar"/>
+</VBox>

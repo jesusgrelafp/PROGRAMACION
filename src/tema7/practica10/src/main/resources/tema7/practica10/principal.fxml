@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefWidth="760" prefHeight="440" stylesheets="@estilos.css"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="tema7.practica10.PrincipalControlador">
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT" styleClass="barra">
+            <Button text="Nuevo contacto" onAction="#nuevo"/>
+            <Button fx:id="botonEliminar" text="Eliminar" onAction="#eliminar" styleClass="peligro"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <TextField fx:id="buscador" promptText="Buscar por nombre"/>
+        </HBox>
+    </top>
+    <center>
+        <TableView fx:id="tabla">
+            <BorderPane.margin><Insets topRightBottomLeft="12"/></BorderPane.margin>
+            <placeholder><Label text="No hay contactos"/></placeholder>
+            <columns>
+                <TableColumn fx:id="colNombre" text="Nombre" prefWidth="150"/>
+                <TableColumn fx:id="colTelefono" text="Teléfono" prefWidth="110"/>
+                <TableColumn fx:id="colCorreo" text="Correo" prefWidth="190"/>
+            </columns>
+        </TableView>
+    </center>
+    <right>
+        <VBox spacing="10" alignment="TOP_CENTER" prefWidth="250" styleClass="ficha">
+            <ImageView fx:id="foto" fitWidth="140" fitHeight="140" preserveRatio="true"/>
+            <Label fx:id="nombre" styleClass="titulo" wrapText="true"/>
+            <Label fx:id="telefono"/>
+            <Label fx:id="correo"/>
+            <Label fx:id="web"/>
+        </VBox>
+    </right>
+</BorderPane>
