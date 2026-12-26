@@ -39,7 +39,7 @@ public class Password {
         return resultado;
     }
 
-    /** Fuerte: más de 2 mayúsculas, más de 1 minúscula y más de 5 números. */
+    /** Fuerte: al menos una mayúscula, una minúscula y un número. */
     public boolean esFuerte() {
         int mayusculas = 0, minusculas = 0, numeros = 0;
         for (int i = 0; i < contrasena.length(); i++) {
@@ -52,6 +52,6 @@ public class Password {
                 numeros++;
             }
         }
-        return mayusculas > 2 && minusculas > 1 && numeros > 5;
+        return mayusculas >= 1 && minusculas >= 1 && numeros >= 1;
     }
 }
